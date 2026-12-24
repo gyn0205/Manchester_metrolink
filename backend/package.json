@@ -1,0 +1,23 @@
+{
+  "name": "metrolink-backend",
+  "version": "1.0.0",
+  "description": "API Express cho Manchester Metrolink Routing: gọi lõi C++ metro.exe, đồng bộ MySQL và SQLite",
+  "main": "server.js",
+  "type": "commonjs",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node thu_api.js",
+    "check-sync": "node check_sync.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.24.6",
+    "sqlite3": "^6.0.1"
+  }
+}
