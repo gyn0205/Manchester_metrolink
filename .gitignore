@@ -1,0 +1,29 @@
+# Thư viện Node.js (rất nặng, cài lại bằng npm install)
+node_modules/
+
+# File biên dịch của C++ (mỗi máy tự biên dịch lại)
+*.exe
+*.o
+*.out
+
+# File build của giao diện React
+dist/
+build/
+
+# File môi trường chứa mật khẩu MySQL và khóa JWT
+.env
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# Feed GTFS thô (~250 MB sau khi giải nén) và file stop_times đã làm sạch (~14 MB):
+# tải lại bằng lệnh trong README.md rồi chạy lại notebook
+data_pipeline/raw_data/
+data_pipeline/processed_data/cleaned_stop_times.csv
+# File trung gian do notebook sinh ra; bản dùng thật nằm ở backend/ và thư mục gốc
+data_pipeline/metrolink.db
+data_pipeline/database.sql
+
+# Log
+*.log
