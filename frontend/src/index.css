@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Màu nhận diện Metrolink (vàng) dùng chung cho cả app: class bg-metro, text-metro, ring-metro... */
+@theme {
+  --color-metro: #f2c500;
+  --color-metro-dark: #c9a400;
+}
